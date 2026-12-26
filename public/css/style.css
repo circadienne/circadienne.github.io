@@ -264,7 +264,6 @@ main > header {
     .thumbnail {
         margin: -1rem;
         margin-bottom: 0;
-
         img { width: 100%; }
     }
 
@@ -462,7 +461,7 @@ table {
     width: fit-content;
     margin: 0;
     display: grid;
-    grid-template-columns: 99vw; /* ugly hack to prevent H overflow */
+    grid-template-columns: 100vw;
 }
 
 .layout-main {

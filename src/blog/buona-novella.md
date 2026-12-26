@@ -9,8 +9,6 @@ thumbnail:
     alt: Rembrandt’s painting “The Three Crosses” showing Jesus Christ being crucified alongside the two thieves, Titus and Dumachus.
 ---
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?si=HpL3fuSWhJWUe-SW&amp;list=OLAK5uy_m4iMTQ7rO-1XOFjwTKUTEb0IlKKixmbfQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 {% sidenote %}
     <cite>La buona novella</cite> tracklist:
     <ol>
@@ -40,7 +38,7 @@ While he wasn’t an atheist, De André wasn’t exactly a Christian. Many of hi
 >
 > I don’t mean to celebrate the glory
 > Or invoke the mercy and forgiveness
-> Of whom I think was a mere man
+> Of him who I consider a mere man
 > Who went down in history as a god…
 
 His point of view on the New Testament is humanist. While he doesn’t believe in Jesus’s divinity, he sees him as a heroic figure who practiced what he preached—forgiveness and love of all men—to a truly superhuman extent. The song quoted above continues with these lines:

@@ -21,6 +21,10 @@ layout: "layouts/post"
 </details>
 
 <style>
+    details, details > p {
+        text-align: left;
+    }
+
     .error {
         color: red;
     }
@@ -34,44 +38,55 @@ layout: "layouts/post"
 
     .control {
         display: grid;
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: 1fr;
         gap: 1em;
     }
 
     #control-container {
         display: grid;
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: 1fr;
+        gap: 1em;
     }
 
     #exams-in {
         margin: 2em 0;
 
-        div {
+        .exam {
             display: grid;
-            grid-template-columns: max-content 1fr max-content 1fr;
-            grid-template-rows: max-content max-content;
+            grid-template-columns: max-content max-content;
             grid-template-areas:
-                "header header header header"
-                "labelcfu cfu labelgrade grade";
+                "header header"
+                "labelcfu cfu"
+                "labelgrade grade";
             gap: .5em;
-            margin: .8em 5em;
 
             h2 {
                 grid-area: header;
                 margin: 0;
+                margin-bottom: 5px;
             }
         }
     }
 
-    output {
+    .results {
         display: grid;
-        grid-template-columns: repeat(4, max-content);
+        grid-template-columns: max-content max-content;
         gap: .5em;
         align-items: end;
 
         span {
             font-family: var(--font-sans);
             font-size: 1.25em;
+        }
+    }
+
+    @media only screen and (min-width: 850px) {
+        .control, #control-container {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .results {
+            grid-template-columns: repeat(4, max-content);
         }
     }
 </style>
@@ -96,7 +111,7 @@ layout: "layouts/post"
 
 <fieldset>
     <legend>Risultati</legend>
-    <output>
+    <output class="results">
         <label for="result-avg">Media ponderata:</label>
         <span id="result-avg">N/A</span>
         <label for="result-grad">Voto di laurea:</label>

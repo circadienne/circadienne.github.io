@@ -20,6 +20,7 @@ function attachToNumberElement(el, callback) {
 function examsAdd() {
     const examId = examCount++;
     const div = examsInList.appendChild(document.createElement("div"));
+    div.classList.add('exam');
     div.dataset.exam_id = examId;
 
     const header = div.appendChild(document.createElement("h2"));

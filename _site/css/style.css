@@ -1,13 +1,13 @@
 /* use Charis SIL - Regular in .woff2 format */
 @font-face {
-    font-family: CharisSILW;
+    font-family: Charis;
     src: url(/res/fonts/Charis-Regular.woff2);
     font-display: swap;
 }
 
 /* use Charis SIL - Italic in .woff2 format */
 @font-face {
-    font-family: CharisSILW;
+    font-family: Charis;
     font-style: italic;
     src: url(/res/fonts/Charis-Italic.woff2);
     font-display: swap;
@@ -15,7 +15,7 @@
 
 /* use Charis SIL - Bold in .woff2 format */
 @font-face {
-    font-family: CharisSILW;
+    font-family: Charis;
     font-weight: bold;
     src: url(/res/fonts/Charis-Bold.woff2);
     font-display: swap;
@@ -23,7 +23,7 @@
 
 /* use Charis SIL - Bold Italic in .woff2 format */
 @font-face {
-    font-family: CharisSILW;
+    font-family: Charis;
     font-weight: bold;
     font-style: italic;
     src: url(/res/fonts/Charis-BoldItalic.woff2);
@@ -44,7 +44,7 @@ cite {
 /* Basic {{{ */
 
 body {
-    font-family: "CharisSILW", serif;
+    font-family: "Charis", serif;
     font-size: 12pt;
     margin: 0;
 }

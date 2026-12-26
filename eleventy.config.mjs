@@ -78,6 +78,12 @@ export default async function (eleventyConfig) {
         return `<aside class="sidenote">${text}</aside>`;
     });
 
+    eleventyConfig.addPairedShortcode("blockquote", (content, attribution) => {
+        return `<blockquote>${mdLib.render(content)}`
+            + (attribution ? `<p class="attribution">${mdLib.renderInline(attribution)}</p>` : '')
+            + `</blockquote>`;
+    });
+
     eleventyConfig.addPairedShortcode("multilang", function _multilangShortcode(text, ...langs) {
         const parts = text.split('===');
         if (parts.length !== langs.length)

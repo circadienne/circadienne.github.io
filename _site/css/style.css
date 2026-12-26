@@ -2,6 +2,7 @@
 @font-face {
     font-family: CharisSILW;
     src: url(/res/fonts/Charis-Regular.woff2);
+    font-display: swap;
 }
 
 /* use Charis SIL - Italic in .woff2 format */
@@ -9,6 +10,7 @@
     font-family: CharisSILW;
     font-style: italic;
     src: url(/res/fonts/Charis-Italic.woff2);
+    font-display: swap;
 }
 
 /* use Charis SIL - Bold in .woff2 format */
@@ -16,6 +18,7 @@
     font-family: CharisSILW;
     font-weight: bold;
     src: url(/res/fonts/Charis-Bold.woff2);
+    font-display: swap;
 }
 
 /* use Charis SIL - Bold Italic in .woff2 format */
@@ -24,6 +27,7 @@
     font-weight: bold;
     font-style: italic;
     src: url(/res/fonts/Charis-BoldItalic.woff2);
+    font-display: swap;
 }
 
 html {
@@ -31,6 +35,10 @@ html {
     --color-accent-2: #ffddfc;
     --color-bg: #b2e1e8;
     --font-sans: -apple-system, system-ui, sans-serif;
+}
+
+cite {
+    text-decoration: dotted underline;
 }
 
 /* Basic {{{ */
@@ -109,9 +117,20 @@ details {
 }
 
 blockquote, .sidenote {
-    text-align: left;
+    &, & p { text-align: left; }
+
     margin-inline-start: 20px;
     margin-inline-end: 20px;
+}
+
+.attribution {
+    font-size: .9em;
+    padding-left: 2em;
+}
+
+p.attribution {
+    &::before { content: "(— " }
+    &::after { content: ")" }
 }
 
 main h1 { font-size: 1.5em; }
@@ -242,7 +261,21 @@ main > header {
         font-style: italic;
     }
 
-    > hgroup {
+    .thumbnail {
+        margin: -1rem;
+        margin-bottom: 0;
+
+        img { width: 100%; }
+    }
+
+    .possible-row {
+        display: flex;
+        flex-direction: column;
+
+        > .data { min-width: fit-content }
+    }
+
+    hgroup {
         flex-grow: 1;
 
         /* Post subtitle */
@@ -340,10 +373,6 @@ table {
             font-size: 1.3em;
         }
 
-        .post-thumb-subtitle em, cite {
-            font-style: normal;
-        }
-
         .post-thumb-date {
             font-size: .85em;
         }
@@ -437,7 +466,7 @@ table {
 }
 
 .layout-main {
-    padding: 1em 1.5em;
+    padding: 1rem;
 }
 
 nav a, nav a:visited {
@@ -517,6 +546,7 @@ footer {
             padding-right: 1em;
             border: none;
             border-right: 1px solid black;
+
             > nav > ul {
                 text-align: right;
                 flex-direction: column;
@@ -526,11 +556,18 @@ footer {
         }
 
         main > header {
-            flex-direction: row;
+            .possible-row {
+                flex-direction: row;
+            }
 
             > .data {
                 padding-top: 1em;
             }
+
+        }
+
+        blockquote, .sidenote {
+            &, & p { text-align: justify; }
         }
 
         footer > nav > ul {

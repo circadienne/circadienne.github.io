@@ -3,6 +3,13 @@ layout: layouts/default.njk
 ---
 
 <header>
+    {% if thumbnail %}
+        <picture class="thumbnail">
+            <img src="{{ thumbnail.image }}" alt="{{ thumbnail.alt }}">
+        </picture>
+    {% endif %}
+
+    <div class="possible-row">
     <hgroup>
         <h1 id="title">{{ title }}</h1>
         {% if subtitle %}
@@ -26,6 +33,7 @@ layout: layouts/default.njk
             {% endif %}
         </aside>
     {% endif %}
+    </div>
 </header>
 
 {{ content }}

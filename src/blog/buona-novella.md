@@ -3,6 +3,10 @@ title: The Gospels Sans Jesus
 subtitle: Fabrizio de André’s <cite>La buona novella</cite>
 date: 2026-10-18
 tags: review
+thumbnail:
+    image: /res/Rembrandt_The_Three_Crosses_1653.jpg
+    preview: /res/Rembrandt_The_Three_Crosses_1653-thumbnail.jpg
+    alt: Rembrandt’s painting “The Three Crosses” showing Jesus Christ being crucified alongside the two thieves, Titus and Dumachus.
 ---
 
 <iframe style="aspect-ratio: 2/1.5" src="https://www.youtube.com/embed/videoseries?si=TlgnanyckIstfbwU&amp;list=OLAK5uy_m4iMTQ7rO-1XOFjwTKUTEb0IlKKixmbfQ" title="YouTube video player with Fabrizio de André’s “La buona novella”" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -23,7 +27,7 @@ tags: review
     </ol>
 {% endsidenote %}
 
-Italy has a proud tradition of singer-songwriters, in Italian called _cantautori_ (a pormanteau of _cantatore_ ‘singer’ and _autore_ ‘author’). Many consider the best representative of this tradition to be Fabrizio de André, known by the nickname _Faber_. The word _faber_ (from Latin ‘smith; maker; artisan’) is a reference to de André’s favourite brand of pencils, Faber-Castelli, but is also a reference to his first name (_Fabrizio_ sounds similar to the Italian _fabbro_ ‘smith’) and to his status as a poet (via the metaphor <span style="font-variant: small-caps">Poet as Maker</span>; see Andrew Hurley’s note to “The Maker” in his translation of Borges’s _Collected Fictions_). In fact, while some of his songs are very musically interesting, his melodies are for the most part very simple in comparison to his beautiful lyricism.
+Italy has a proud tradition of singer-songwriters, in Italian called _cantautori_ (a portmanteau of _cantatore_ ‘singer’ and _autore_ ‘author’). Many consider the best representative of this tradition to be Fabrizio de André, known by the nickname _Faber_. The word _faber_ (Latin for ‘smith; maker; artisan’) is a reference to de André’s favourite brand of pencils, Faber-Castelli, but is also a reference to his first name (_Fabrizio_ sounds similar to the Italian _fabbro_ ‘smith’) and to his status as a poet (via the metaphor <span style="font-variant: small-caps">Poet as Maker</span>; see Andrew Hurley’s note to “The Maker” in his translation of Borges’s _Collected Fictions_). In fact, while some of his songs are very musically interesting, his melodies are for the most part very simple in comparison to his beautiful lyricism.
 
 After the 1968 student revolutions, while his contemporaries write songs and release albums celebrating or in some way commenting on them, de André begins work on an album retelling Jesus’s life.[^1968] He ultimately releases it in 1969 with the title _La buona novella_ (‘The Good News’), a literal translation of the Greek _<span style="font-family: serif">εὐαγγέλιον</span>_ (_evangelion_, ‘good news; Gospel’).
 
@@ -51,7 +55,7 @@ His point of view on the New Testament is humanist. While he doesn’t believe i
 > Forgiving with his last breath
 > Those who kill him in the embrace of a cross
 
-This conception of Jesus the Man as well as his deep reverence for him come to the fore in _La buona novella_. The narrative of the Gospels is inserted between the introductory _“Laudate dominum”_ (from Latin ‘Praise the Lord’) and the closing _“Laudate hominem”_ (‘Praise the Man’) and told through the lives of what are ordinarily considered secondary characters.
+This conception of Jesus the Man as well as his deep reverence for him come to the fore in _La buona novella_. The narrative of the Gospels is inserted between the introductory _“Laudate dominum”_ (Latin for ‘Praise the Lord’) and the closing _“Laudate hominem”_ (‘Praise the Man’) and told through the lives of what are ordinarily considered secondary characters.
 
 The story opens with _“L’infanzia di Maria”_ (‘Mary’s Childhood’). In all four canonical gospels, Mary comes to us as a full-formed figure. Compared with the fact that she will give birth to the Redeemer, her past isn’t given a second thought. De André, on the other hand, dedicates considerable time to her tragic childhood as related by the apocryphal Gospel of James. As a child, Mary is taken away from her parents and made to grow up in a temple. Before she gets her first period, she is led out and presented in front of a crowd of male inhabitants. The choir’s initial compassionate address to Mary (‘the wind and the season have gone back to their games / but not with you, child kneeling in the temple’) turns into a jumbled mess of exclamations as the excited crowd scrutinises her appearance, falling over themselves in praising her face, her hair, her ‘flesh of paradise’—the tempo rises and makes you feel what Mary must have felt while being ogled by tens of her potential husbands.
 

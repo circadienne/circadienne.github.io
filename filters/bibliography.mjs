@@ -145,7 +145,7 @@ function cite(cited, options) {
         else
             return `<a href="#${cited.key}" id="${getCitationId(cited.key, id)}" data-citation-id="${id}" title="Citation № ${id} of `
                 + cited.computed.entryPlain
-                + (pageStr ? ` (${getPagePrefix(pageStr)} ${pageStr})` : '') + `.">${content}</a>`;
+                + (pageStr ? `${getPagePrefix(pageStr)} ${pageStr}` : '') + `">${content}</a>`;
     }
 
     const yearStr = (cited.year || cited.in?.year || 'n.d.') + (pageStr ? `: ${pageStr}` : '');
@@ -182,7 +182,10 @@ export function citeFilter(citeObjs, bib) {
         citeObjs = [citeObjs];
 
     const strings = [];
-    for (const citeObj of citeObjs) {
+    for (let citeObj of citeObjs) {
+        if (typeof citeObj === 'string')
+            citeObj = {key: citeObj};
+
         const cited = bib.items[citeObj.key];
         if (cited === undefined)
             error(citeFilter, `key ${citeObj.key} not found`);
@@ -236,7 +239,7 @@ export function displayItem(cited, options) {
         const nbsp = options.plainText ? ' ' : '&nbsp;';
         return `${authorStr}. ${title}. ${journal}, vol.${nbsp + cited.volume}, no.${nbsp + cited.issue}, ${year}, ${getPagePrefix(cited.pages) + nbsp + cited.pages}`;
     }
-    return addPeriod(authorStr) + addPeriod(year) + addPeriod(title) + addPeriod(suffix);
+    return addPeriod(authorStr) + addPeriod(year) + addPeriod(title) + suffix;
 }
 
 function sortBib(bib) {

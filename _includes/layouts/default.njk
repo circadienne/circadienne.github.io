@@ -37,6 +37,12 @@
     {% endif %}
     {# <meta property="og:url" content="{{ data.url }}"> #}
 
+    {% if thumbnail %}
+        <meta property="og:image" content="{{ thumbnail.preview }}">
+        <meta property="og:image:width" content="600">
+        <meta property="og:image:height" content="600">
+    {% endif %}
+
     <script>
         window.addEventListener("click", () => {
             const [sx, sy] = [window.scrollX, window.scrollY];

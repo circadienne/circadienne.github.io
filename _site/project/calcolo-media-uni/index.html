@@ -26,6 +26,8 @@
     
     
 
+    
+
     <script>
         window.addEventListener("click", () => {
             const [sx, sy] = [window.scrollX, window.scrollY];
@@ -62,6 +64,9 @@
             <main>
                 
 <header>
+    
+
+    <div class="possible-row">
     <hgroup>
         <h1 id="title">Calcolo media ponderata</h1>
         
@@ -77,13 +82,14 @@
             
         </aside>
     
+    </div>
 </header>
 
 
 <details>
     <summary>Come si calcola la media?</summary>
 
-    <p>Di ogni esame, lǝ studentǝ può ricevere un voto che va da 18 (il voto minimo) fino a 30 e lode (30L). Numericamente, 30 e lode corrisponde a 31. Ogni esame ha anche un determinato numero di crediti assegnati (detti <dfn>CFU</dfn>) corrispondenti al numero di ore di studio necessarie per passarlo. In termini semplici, possiamo dire che un esame da 9 crediti sarà più impegnativo di un esame da 3 crediti.</p>
+    <p>Di ogni esame, lǝ studentǝ può ricevere un voto che va da 18 (il voto minimo) fino a 30 e lode (30L). Numericamente, 30 e lode corrisponde a 31. Ogni esame ha anche un determinato numero di crediti assegnati (detti <dfn>CFU</dfn>) corrispondenti al numero di ore di studio necessarie per passarlo. In termini semplici, possiamo dire che un esame da 9 crediti sarà più impegnativo che un esame da 3 crediti.</p>
 
     <p>Per fare la media si prende la somma del prodotto tra il voto (da 18 a 31) e i CFU divisa per il prodotto di tutti i CFU. Quindi, se lǝ studentǝ ha sostenuto due esami, uno da 6 crediti con il voto finale di 30 e uno da 9 crediti con il voto finale di 26, la media risultante sarà uguale a <code>(30 × 6 + 26 × 9) ÷ (6 + 9) = 27,6</code>.</p>
 </details>

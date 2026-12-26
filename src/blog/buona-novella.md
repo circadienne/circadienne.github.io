@@ -9,21 +9,21 @@ thumbnail:
     alt: Rembrandt’s painting “The Three Crosses” showing Jesus Christ being crucified alongside the two thieves, Titus and Dumachus.
 ---
 
-<iframe style="aspect-ratio: 2/1.5" src="https://www.youtube.com/embed/videoseries?si=TlgnanyckIstfbwU&amp;list=OLAK5uy_m4iMTQ7rO-1XOFjwTKUTEb0IlKKixmbfQ" title="YouTube video player with Fabrizio de André’s “La buona novella”" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?si=HpL3fuSWhJWUe-SW&amp;list=OLAK5uy_m4iMTQ7rO-1XOFjwTKUTEb0IlKKixmbfQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 {% sidenote %}
     <cite>La buona novella</cite> tracklist:
     <ol>
-        <li><em>Laudate dominum</em> (‘Praise the Lord’)</li>
-        <li><em>L’infanzia di Maria</em> (‘Mary’s Childhood’)</li>
-        <li><em>Il ritorno di Giuseppe</em> (‘Joseph’s Return’)</li>
-        <li><em>Il sogno di Maria</em> (‘Mary’s Dream’)</li>
-        <li><em>Ave Maria</em></li>
-        <li><em>Maria nella bottega d’un falegname</em> (‘Mary in a Carpenter’s Workshop’)</li>
-        <li><em>Via della croce</em> (‘<em>Via Crucis</em>’)</li>
-        <li><em>Tre madri</em> (‘Three Mothers’)</li>
-        <li><em>Il testamento di Tito</em> (‘Titus’s Will’)</li>
-        <li><em>Laudate hominem</em> (‘Praise the Man’)</li>
+        <li><a href="https://youtu.be/u66rL7w6zdQ"><em>Laudate dominum</em></a> (‘Praise the Lord’)</li>
+        <li><a href="https://youtu.be/8U75oP34jy0"><em>L’infanzia di Maria</em></a> (‘Mary’s Childhood’)</li>
+        <li><a href="https://youtu.be/3WV4ackr1y8"><em>Il ritorno di Giuseppe</em></a> (‘Joseph’s Return’)</li>
+        <li><a href="https://youtu.be/I0qH7-7yKWU"><em>Il sogno di Maria</em></a> (‘Mary’s Dream’)</li>
+        <li><a href="https://youtu.be/7rSKJZP07Fg"><em>Ave Maria</em></a></li>
+        <li><a href="https://youtu.be/W1xWgc_AEyE"><em>Maria nella bottega d’un falegname</em></a> (‘Mary in a Carpenter’s Workshop’)</li>
+        <li><a href="https://youtu.be/9li67dDrgkU"><em>Via della croce</em></a> (‘<em>Via Crucis</em>’)</li>
+        <li><a href="https://youtu.be/7f4ehrzXId8"><em>Tre madri</em></a> (‘Three Mothers’)</li>
+        <li><a href="https://youtu.be/MjJxgFqAtoM"><em>Il testamento di Tito</em></a> (‘Titus’s Will’)</li>
+        <li><a href="https://youtu.be/mif1WA3xjB0"><em>Laudate hominem</em></a> (‘Praise the Man’)</li>
     </ol>
 {% endsidenote %}
 

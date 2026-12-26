@@ -5,7 +5,7 @@ layout: layouts/default.njk
 <header>
     {% if thumbnail %}
         <picture class="thumbnail">
-            <img src="{{ thumbnail.image }}" alt="{{ thumbnail.alt }}">
+            <img src="{{ thumbnail.image }}" alt="{{ thumbnail.alt }}" title="{{ thumbnail.alt }}">
         </picture>
     {% endif %}
 

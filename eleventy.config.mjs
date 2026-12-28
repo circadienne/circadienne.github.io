@@ -84,6 +84,16 @@ export default async function (eleventyConfig) {
             + `</blockquote>`;
     });
 
+    eleventyConfig.addPairedShortcode("entry", (content, id, args) => {
+        return `<article class="entry" id="${id}">
+            <hgroup>
+                <p class="entry-dateline">${args.place}, ${dateFilter(new Date(Date.parse(args.date)))}</p>
+                <h1 class="entry-title">${args.title || '* * *'}</h1>
+            </hgroup>
+            ${mdLib.render(content)}
+        </article>`;
+    });
+
     eleventyConfig.addPairedShortcode("multilang", function _multilangShortcode(text, ...langs) {
         const parts = text.split('===');
         if (parts.length !== langs.length)

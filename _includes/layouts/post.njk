@@ -25,11 +25,11 @@ layout: layouts/default.njk
             {% if parent %}
                 <nav>Filed under: <a href="{{ parent.url }}">{{ parent.title }}</a></nav>
             {% endif %}
-            {% if date %}
-                {{ date | date }}
-            {% endif %}
             {% if tags and tags | filterDisplayedTags | length %}
                 <span class="tag-line">Tagged as: {{ tags | filterDisplayedTags | tagDisplay }}</span>
+            {% endif %}
+            {% if date %}
+                {{ date | date }}
             {% endif %}
         </aside>
     {% endif %}

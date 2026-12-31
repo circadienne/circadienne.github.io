@@ -67,17 +67,17 @@
             </ul>
         {% endmacro %}
 
-        {% macro navLinkAttrs(url, tag) %}{#
-            #} href="{{ url }}" {% if page.url == url or (tags and tags | contains(tag)) %} class="nav-link-active" {% endif %}{#
-        #}{% endmacro %}
+        {% macro navLinkAttrs(url, tag) -%}
+            href="{{ url }}" {% if url == page.url or parent.url == url -%} class="nav-link-active" {%- endif %}
+        {%- endmacro %}
 
         {% macro nav(detail, class) %}
             <nav>
                 <ul class="nav-links">
                     <li><a {{ navLinkAttrs("/") }}>Home</a></li>
-                    <li><a {{ navLinkAttrs("/blog/", "blog") }}>Blog</a>{% if detail %} {{ samples("blog") }}{% endif %}</li>
-                    <li><a {{ navLinkAttrs("/writing/", "writing") }}>Writing</a>{% if detail %} {{ samples("writing") }}{% endif %}</li>
-                    <li><a {{ navLinkAttrs("/project/", "project") }}>Projects</a>{% if detail %} {{ samples("project") }}{% endif %}</li>
+                    <li><a {{ navLinkAttrs("/blog/") }}>Blog</a>{% if detail %} {{ samples("blog") }}{% endif %}</li>
+                    <li><a {{ navLinkAttrs("/writing/") }}>Writing</a>{% if detail %} {{ samples("writing") }}{% endif %}</li>
+                    <li><a {{ navLinkAttrs("/project/") }}>Projects</a>{% if detail %} {{ samples("project") }}{% endif %}</li>
                     <li><a {{ navLinkAttrs("/obcasnik/") }}>Občasník</a></li>
                     <li><a {{ navLinkAttrs("/links/") }}>Links</a></li>
                     <li><a {{ navLinkAttrs("/about/") }}>About</a>{% if detail %} <ul class="samples">
@@ -93,7 +93,7 @@
         </header>
 
         <div class="layout-main">
-            <main{% if lang %} lang="{{ lang }}"{% endif %}>
+            <main {%- if lang %} lang="{{ lang }}" {%- endif %}>
                 {{ content }}
             </main>
 

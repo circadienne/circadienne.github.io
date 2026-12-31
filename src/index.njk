@@ -22,7 +22,7 @@ cssInclude: [ '/css/index.css' ]
         <ul class="post-thumb-list">
             {% set items = collections[collection] | reverse | firstN(maxSamples) %}
             {% for item in items %}
-                <li>{{ item | postThumbnail | safe }}</li>
+                <li>{{ item | postThumbnail }}</li>
             {% endfor %}
             {% if collections[collection] | length > maxSamples %}
                 <li><a href="/{{ collection }}/">More…</a></li>

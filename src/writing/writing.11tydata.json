@@ -1,6 +1,6 @@
 {
     "tags": ["post", "writing"],
-    "layout": "layouts/post.njk",
+    "layout": "post.njk",
     "parent": {
         "title": "Writing",
         "url": "/writing/"

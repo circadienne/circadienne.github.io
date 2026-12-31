@@ -12,10 +12,11 @@ function dateFilter(date) {
 export default async function (eleventyConfig) {
     // === Eleventy config ===
     eleventyConfig.addPassthroughCopy({
-        "./public/": "/",
-        "./public/favicon.png": "/favicon.png",
+        "./static/": "/",
+        "./static/favicon.png": "/favicon.png",
     });
     eleventyConfig.addPassthroughCopy("src/**/*.{js,css}");
+    eleventyConfig.setLayoutsDirectory("../_layouts");
 
     eleventyConfig.setNunjucksEnvironmentOptions({
         throwOnUndefined: true,
